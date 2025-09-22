@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: postgrest-api
+    plan: free
+    env: docker
+    envVars:
+      - key: PGRST_DB_URI
+        value: "postgresql://bibblerbytes:DpsBCnfwis7MNUef7I9lcszg1NrWtyPv@dpg-d388tb7fte5s73bt1cmg-a.oregon-postgres.render.com/social_posts?sslmode=require"
+      - key: PGRST_DB_SCHEMA
+        value: "public"
+      - key: PGRST_DB_ANON_ROLE
+        value: "anon"
+      - key: PGRST_JWT_SECRET
+        value: "z5aI6ugoTztes4ua49ZxoAJeTdq2LRgQ0jng5PHwSF4="
